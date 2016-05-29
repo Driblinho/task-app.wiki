@@ -1,0 +1,1 @@
+# Zmienne kontekstowe aplikacji
