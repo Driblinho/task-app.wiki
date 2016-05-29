@@ -1,0 +1,1 @@
+# Sposób kompilacji programu
