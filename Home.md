@@ -25,7 +25,7 @@ Admin może dodawać, usuwać, modyfikować projekty i zadania.
 **_Kierownik_** - ma na celu zarządzanie grupą w projekcie. Może zarządzać projektem, tworzyć i modyfikować
 zadania oraz przydzielać do projektu innych uczestników.
 
-**_Pracownik_ **- może tworzyć własne projekty, zarządzać zadaniami, zapraszać
+**_Pracownik_** - może tworzyć własne projekty, zarządzać zadaniami, zapraszać
 do projektu innych uczestników.
 
 **_Kandydat_** - jest to status przejściowy po rejestracji. Kandydat jest aktywowany przez
@@ -37,3 +37,7 @@ administratora.#
 ***
 Komunikacja w zespole głównie odbywa się na podstawie przydzielania zadań pomiędzy uczestnikami projektu.
 Przy zmianie statusu admin, osoba zmieniająca status oraz twórca projektu mogą wystawić komentarz dotyczący zadania.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Driblinho/task-app/master/inne/img/motto.png" width="150">
+</p>
