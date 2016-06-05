@@ -1,6 +1,6 @@
 ## Tarsius Menadżer Zadań - oprogramowanie do zarządzania zadaniami.
 
-![](https://raw.githubusercontent.com/Driblinho/task-app/master/inne/img/DVD_Cover.png)
+![](https://raw.githubusercontent.com/Driblinho/task-app/master/inne/img/wikitop.png)
 
 ***
 **Opis Programu**
