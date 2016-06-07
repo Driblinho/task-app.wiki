@@ -1,6 +1,7 @@
 # Zmienne kontekstowe aplikacji
 ## Zmienne wspomagające komunikację między kontrolerami rejestrowane w kontekscie aplikacji dostarczanym razem z [DataFX](http://www.javafxdata.org/)
 Tworzenie zmiennych kontekstowych:
+
 `ApplicationContext.getInstance().register("klucz", Object );`
 
 Pobieranie zmiennych kontekstowych: 
